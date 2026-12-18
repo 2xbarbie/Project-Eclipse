@@ -1,0 +1,15 @@
+name: EclipseCore
+version: 0.1.0
+main: dev.projecteclipse.core.EclipseCore
+api-version: '26.4'
+description: Core player profile and progression foundation for Project ECLIPSE.
+author: Project ECLIPSE
+commands:
+  eclipse:
+    description: Project ECLIPSE player and admin commands.
+    usage: /eclipse [stats|quest|xp]
+    aliases: [ec]
+permissions:
+  eclipse.admin:
+    description: Allows ECLIPSE administrator commands.
+    default: op

@@ -1,0 +1,8 @@
+# XP required to advance from the current level.
+# Formula: base-xp + (current-level - 1) * xp-per-level
+progression:
+  base-xp: 100
+  xp-per-level: 50
+
+messages:
+  prefix: "&8[&5ECLIPSE&8] &r"

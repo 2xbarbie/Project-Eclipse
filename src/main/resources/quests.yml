@@ -1,0 +1,13 @@
+# Phase 1 quest catalogue (definitions only).
+# Quest acceptance, objectives and rewards will be implemented in a later phase.
+quests:
+  first-steps:
+    name: "First Steps"
+    description: "Speak with the village guide and learn about the frontier."
+    level: 1
+    category: "main"
+  echoes-of-the-past:
+    name: "Echoes of the Past"
+    description: "Discover an inscription hidden among the old ruins."
+    level: 3
+    category: "side"
